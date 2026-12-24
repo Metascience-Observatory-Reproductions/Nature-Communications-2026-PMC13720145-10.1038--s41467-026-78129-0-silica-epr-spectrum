@@ -1,0 +1,2 @@
+panel,axis_range_G,file_points_in_range,reproduced_cells_in_range,file_points_on_trace,tolerance_px,tolerance_intensity_units,control_draws_minus1_on_trace,control_draws_plus1_on_trace,px_per_intensity_unit,trace_columns
+Figure S19,3500-3530,307,307,304,1.0,80,124,135,0.0124934,624
