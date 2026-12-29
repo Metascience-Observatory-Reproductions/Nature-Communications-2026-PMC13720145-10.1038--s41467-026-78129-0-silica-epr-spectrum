@@ -270,6 +270,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (unrounded) and difference for every cell |
 | `checks.py` | supporting observations 1–8 |
 | `make_overlays.py` | compares Figure S19 with the sheet; writes `figure_comparison.csv`, `figure_S19_trace.csv` and `overlays/figure_S19_replot.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure_S19_trace.csv` | the comparison counts, and the trace measured from the published panel |
 | `overlays/figure_S19_replot.png` | the panel redrawn from the measured trace and the sheet |
 | `scan_other_sheets.py`, `screen/other_sheets_matlab_seed0_xcorr.csv` | search of every sheet for the same stream |
@@ -284,7 +285,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 octave --no-gui --quiet replay.m
-python make_overlays.py        # needs sources/41467_2026_78129_MOESM1_ESM.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

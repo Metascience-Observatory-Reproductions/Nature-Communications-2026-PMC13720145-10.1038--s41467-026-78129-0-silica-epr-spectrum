@@ -39,6 +39,10 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 from replay import A, CENTRE_INDEX, DBPP, FIRST_DRAW, N_POINTS, S, matlab_randn  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 SI_PDF = HERE / "sources" / "41467_2026_78129_MOESM1_ESM.pdf"
 PAGE = 37                  # 1-based page of Figure S19 in the Supplementary Information
